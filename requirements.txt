@@ -1,0 +1,5 @@
+cvxpy
+ipykernel
+matplotlib
+numpy
+scikit-learn
